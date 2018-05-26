@@ -24,6 +24,8 @@ La dinámica del Wiki es la siguiente:
 
 5) Una vez que termine de ingresar su concepto o conceptos (y de complementar los de sus compañeros, si así usted decidió hacerlo), dé clic en Save Page o Guardar Página.
 
+NOTA: En la Unidad 1 fue ingresado el primer concepto como muestra de qué es lo que se debe hacer con la Wiki. Sin embargo, las demás unidades se encuentran en blanco para que ustedes mismos sean quienes construyan este Glosario de Términos.
+
 ## Forma de Evaluación:
 
 Su participación en esta Wiki tomará en cuenta lo siguiente:
