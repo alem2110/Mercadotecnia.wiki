@@ -6,3 +6,4 @@
 
 **Mercadotecnia:** Proceso o conjunto de actividades que permiten conocer y satisfacer las necesidades del mercado meta para obtener un valor a cambio.
 
+**Publicos:** Cualquier grupo que tiene un interés real o potencial en, o un impacto sobre, la capacidad de una organización para alcanzar sus objetivos.
