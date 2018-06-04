@@ -1,0 +1,1 @@
+Clientes** : Es el comprador potencial o real de los productos o servicios , puede ser una persona o una empresa
