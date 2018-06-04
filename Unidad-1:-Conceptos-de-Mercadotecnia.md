@@ -6,4 +6,8 @@
 
 **Mercadotecnia:** Proceso o conjunto de actividades que permiten conocer y satisfacer las necesidades del mercado meta para obtener un valor a cambio.
 
+**Mercadotecnia Comercial:** Se encarga de crear estrategias de mercadotecnia orientadas al último consumidor, buscando satisfacer sus necesidades.
+
+**Mercadotecnia Industrial:** Se encarga de crear estrategias de ventas activas para los productos dirigidos a profesionales de varias áreas.
+
 **Publicos:** Cualquier grupo que tiene un interés real o potencial en, o un impacto sobre, la capacidad de una organización para alcanzar sus objetivos.
