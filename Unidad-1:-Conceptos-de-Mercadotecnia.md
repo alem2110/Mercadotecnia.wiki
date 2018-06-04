@@ -13,3 +13,14 @@
 **Mercadotecnia Industrial:** Se encarga de crear estrategias de ventas activas para los productos dirigidos a profesionales de varias áreas.
 
 **Publicos:** Cualquier grupo que tiene un interés real o potencial en, o un impacto sobre, la capacidad de una organización para alcanzar sus objetivos.
+
+**Enfoque de Producción** Los clientes prefieren los productos que están disponibles y que son costeables. Orientado en la eficiencia de la producción y la distribución.
+
+**Enfoque de Producto** Los consumidores prefieren los productos que ofrezcan la mejor calidad, desempeño y características innovadoras.
+
+**Enfoque de Ventas** Los consumidores comprarán suficientes productos sólo a través de esfuerzos de venta y promoción.
+
+**Enfoque de Marketing** Los consumidores comprarán los productos que satisfagan sus necesidades (incluso cuando aún no as conozcan).
+
+**Enfoque de Marketing Social** La compañía debe considerar los deseos de los clientes, los requerimientos de la compañía y los intereses a largo plazo de la sociedad.
+
