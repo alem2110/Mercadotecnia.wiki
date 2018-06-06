@@ -6,6 +6,8 @@
 
 **Intermediarios del marketing** ayudan a la empresa a promover, vender y distribuir sus productos a los compradores finales. Incluyen a los revendedores, empresas de distribución física, agencias de servicios de marketing e intermediarios financieros
 
+**Marketing Social:** marketing que plantea dos tipos de objetivos por un lado están los deseos que buscan los consumidores a corto plazo mientras que por otro lado se valora el bien estar a un plazo medio largo.
+
 **Mercadotecnia:** Proceso o conjunto de actividades que permiten conocer y satisfacer las necesidades del mercado meta para obtener un valor a cambio.
 
 **Mercadotecnia Comercial:** Se encarga de crear estrategias de mercadotecnia orientadas al último consumidor, buscando satisfacer sus necesidades.
