@@ -2,6 +2,8 @@
 
 **Administración de la Mercadotecnia** Es el proceso de planeación, organización, dirección y control de los esfuerzos destinados a conseguir los intercambios deseados con los mercados que se tienen como objetivos por parte de la organización.
 
+Clientes** : Es el comprador potencial o real de los productos o servicios , puede ser una persona o una empresa
+
 **Intermediarios financieros** Incluyen bancos, empresas de crédito, aseguradoras y otros negocios que ayudan a financiar las transacciones o asegurarse contra los riesgos asociados 
 
 **Intermediarios del marketing** ayudan a la empresa a promover, vender y distribuir sus productos a los compradores finales. Incluyen a los revendedores, empresas de distribución física, agencias de servicios de marketing e intermediarios financieros
