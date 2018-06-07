@@ -30,3 +30,4 @@
 
 **Enfoque de Marketing Social** La compañía debe considerar los deseos de los clientes, los requerimientos de la compañía y los intereses a largo plazo de la sociedad.
 
+**Mercadotecnia  Emocional** Se  busca  llegar  a  través  de emociones  de sorpresa,  felicidad,  miedo, pena, amor,…  y se consigue  incitar  indirectamente  a algunos  tipos de  acciones  en  el cliente. 
