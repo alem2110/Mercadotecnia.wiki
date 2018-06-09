@@ -2,4 +2,6 @@
 
 **Comercialización:** Conjunto de acciones y procedimientos para introducir eficazmente los productos en el sistema de distribución. Comercializar un producto consiste en encontrar para él la presentación y el acondicionamiento que lo vuelvan atractivo en el mercado.
 
+**Proceso de difusión: ** El proceso por el que una innovación se propaga dentro de un sistema social a lo largo del tiempo. 
+
 **Prueba de mercado**es una técnica de investigación que consiste en procurar conocer directamente la respuesta de las personas ante un producto, servicio, idea, publicidad, etc., con el fin de obtener determinada información necesaria para una investigacíon
