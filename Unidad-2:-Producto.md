@@ -12,4 +12,11 @@
 
 **Prueba de mercado**es una técnica de investigación que consiste en procurar conocer directamente la respuesta de las personas ante un producto, servicio, idea, publicidad, etc., con el fin de obtener determinada información necesaria para una investigacíon
 
+**Servicio:** Un servicio es la acción de realizar algo para alguien o alguna cosa. Es muy intangible (no material).
+No se puede:
+* Tocar
+* Ver
+* Degustar
+* Escuchar
+* Sentir
 
