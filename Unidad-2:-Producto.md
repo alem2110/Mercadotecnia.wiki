@@ -2,6 +2,8 @@
 
 **Bienes de Capital** Es un bien duradero (no se agota de manera temprana), es usado en la produccion de bienes o servicios. Los bienes de capital son uno de los tres tipos de entradas del productor, todos ellos se conocen como factores de produccion primarios.
 
+**Bienes de conveniencia** Un producto de conveniencia es un artículo relativamente barato cuya compra exige poco esfuerzo, como porjemplo Caramelos, refrescos, peines, aspirinas, pequeños artículos de ferretería, tintorería y lavado de automóviles entran en la categoría de productos de conveniencia 
+
 **Bienes industriales** Productos adquiridos por individuos y organizaciones para procesarlos o utilizarlos en algún negocio
 
 **Comercialización:** Conjunto de acciones y procedimientos para introducir eficazmente los productos en el sistema de distribución. Comercializar un producto consiste en encontrar para él la presentación y el acondicionamiento que lo vuelvan atractivo en el mercado.
