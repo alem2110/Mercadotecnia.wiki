@@ -1,4 +1,5 @@
 # Unidad 2: Producto
+**Bienes industriales** Productos adquiridos por individuos y organizaciones para procesarlos o utilizarlos en algún negocio
 
 **Comercialización:** Conjunto de acciones y procedimientos para introducir eficazmente los productos en el sistema de distribución. Comercializar un producto consiste en encontrar para él la presentación y el acondicionamiento que lo vuelvan atractivo en el mercado.
 
