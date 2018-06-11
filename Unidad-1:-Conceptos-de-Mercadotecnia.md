@@ -18,7 +18,11 @@
 
 **Mercadotecnia Industrial:** Se encarga de crear estrategias de ventas activas para los productos dirigidos a profesionales de varias áreas.
 
+** Proveedores ** : Proporcionan los recursos que la empresa 
+necesita para producir sus bienes y servicios.
+
 **Publicos:** Cualquier grupo que tiene un interés real o potencial en, o un impacto sobre, la capacidad de una organización para alcanzar sus objetivos.
+
 
 **Enfoque de Producción** Los clientes prefieren los productos que están disponibles y que son costeables. Orientado en la eficiencia de la producción y la distribución.
 
