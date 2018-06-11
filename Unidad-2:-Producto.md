@@ -1,10 +1,15 @@
 # Unidad 2: Producto
+
+**Bienes de Capital** Es un bien duradero (no se agota de manera temprana), es usado en la produccion de bienes o servicios. Los bienes de capital son uno de los tres tipos de entradas del productor, todos ellos se conocen como factores de produccion primarios.
+
 **Bienes industriales** Productos adquiridos por individuos y organizaciones para procesarlos o utilizarlos en algún negocio
 
 **Comercialización:** Conjunto de acciones y procedimientos para introducir eficazmente los productos en el sistema de distribución. Comercializar un producto consiste en encontrar para él la presentación y el acondicionamiento que lo vuelvan atractivo en el mercado.
 
 **Proceso de difusión:** El proceso por el que una innovación se propaga dentro de un sistema social a lo largo del tiempo. 
 
+**Proveedores:** Son los que proporcionan los recursos que la empresa necesita para producir sus bienes y/o servicios
+
 **Prueba de mercado**es una técnica de investigación que consiste en procurar conocer directamente la respuesta de las personas ante un producto, servicio, idea, publicidad, etc., con el fin de obtener determinada información necesaria para una investigacíon
 
-**Bienes de Capital** Es un bien duradero (no se agota de manera temprana), es usado en la produccion de bienes o servicios. Los bienes de capital son uno de los tres tipos de entradas del productor, todos ellos se conocen como factores de produccion primarios.
+
