@@ -4,6 +4,8 @@
 
 ****Clientes**** : Es el comprador potencial o real de los productos o servicios , puede ser una persona o una empresa
 
+**Competidores** Es el conjunto de compañías que coinciden en el mismo mercado u ofrecen productos parecidos. Lo cual causa mayor oferta y origina una repartición del mercado.
+
 **Intermediarios financieros** Incluyen bancos, empresas de crédito, aseguradoras y otros negocios que ayudan a financiar las transacciones o asegurarse contra los riesgos asociados 
 
 **Intermediarios del marketing** ayudan a la empresa a promover, vender y distribuir sus productos a los compradores finales. Incluyen a los revendedores, empresas de distribución física, agencias de servicios de marketing e intermediarios financieros
@@ -38,4 +40,4 @@ necesita para producir sus bienes y servicios.
 
 **Mercadotecnia  Emocional** Se  busca  llegar  a  través  de emociones  de sorpresa,  felicidad,  miedo, pena, amor,…  y se consigue  incitar  indirectamente  a algunos  tipos de  acciones  en  el cliente. 
 
-**Competidores** Es el conjunto de compañías que coinciden en el mismo mercado u ofrecen productos parecidos. Lo cual causa mayor oferta y origina una repartición del mercado.
+
