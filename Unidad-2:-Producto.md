@@ -14,6 +14,8 @@
 
 **Proveedores:** Son los que proporcionan los recursos que la empresa necesita para producir sus bienes y/o servicios
 
+**Producto Aumentado** Al construir un producto aumentado alrededor de los beneficios básicos y de producto real, se ofrece al consumidor servicios y beneficios adicionales. Es aquel que supera las expectativas que los consumidores habían depositado en el, es el tercer escalafón dentro de los niveles para clasificar al producto
+
 **Prueba de mercado**es una técnica de investigación que consiste en procurar conocer directamente la respuesta de las personas ante un producto, servicio, idea, publicidad, etc., con el fin de obtener determinada información necesaria para una investigacíon
 
 **Servicio:** Un servicio es la acción de realizar algo para alguien o alguna cosa. Es muy intangible (no material).
