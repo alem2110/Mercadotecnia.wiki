@@ -11,3 +11,5 @@
 **Punto de equilibrio:** Es aquel punto de actividad en el cual los ingresos totales son exactamente equivalentes a los costos totales asociados con la venta o creación de un producto. Es decir, es aquel punto de actividad en el cual no existe utilidad, ni pérdida.
 
 **Precio de Economía: precio bajo, con costos de mercadotecnia y promoción del producto al mínimo.
+
+**Valor Agregado** Es un concepto utilizado en economía, finanzas y contabilidad con dos significados diferentes. Desde el punto de vista contable, la gran diferencia entre el importe de las ventas y el de las compras, es decir, la diferencia entre los precios de mercado y costos de producción.
