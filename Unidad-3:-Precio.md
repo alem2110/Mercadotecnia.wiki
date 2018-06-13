@@ -1,5 +1,14 @@
 # Unidad 3: Precio
 
+**Costos Fijos:** Costos que no cambian con los niveles de
+producción o venta.
+
+**Costos Totales:** Suma de los costos fijos y variables para un nivel
+específico de producción.
+
+**Costos Variables:** Costos que varían directamente con el nivel de
+producción.
+
 **Precio** Generalmente se denomina precio al pago o recompensa asignado a la obtencion de bienes o servicios o una mercancia cualquiera. A pesar que tal pago no necesariamente se efectua en dinero los precios son generalmente referidos o medidos en unidades monetarias.
 
 **Precio de descreme:** Se trata de poner el precio en el nivel más alto posible que los consumidores más interesados estarían dispuestos a pagar por él.
