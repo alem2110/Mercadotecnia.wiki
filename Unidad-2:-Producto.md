@@ -29,3 +29,7 @@ No se puede:
 * Escuchar
 * Sentir
 
+**Bienes de Especialidad:**
+Características únicas, no hay comparación
+Se hace investigación extensiva
+El consumidor está dispuesto a pagar un precio premium.
