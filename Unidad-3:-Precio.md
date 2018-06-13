@@ -15,6 +15,8 @@ producción.
 
 **Precio de penetración** Se le denomina a la estrategia de posicionar en el mercado un precio bajo a un producto de manera inicial y con esto atraer nuevos clientes. Todo esto provoca el aumento de las ventas y el desaliento de los competidores. 
 
+**Precio geográfico:** Son las variaciones de precio en diferentes partes del mundo.
+
 **Precio Premium**Premium es un adjetivo que se utiliza para calificar a un servicio o un producto de caracteristicas especiales, de calidad superior a la media, Lo habitual es que lo premium sea un privilegio destinado a aquellos consumidores que pagan un monto adicional.
 
 **Punto de equilibrio:** Es aquel punto de actividad en el cual los ingresos totales son exactamente equivalentes a los costos totales asociados con la venta o creación de un producto. Es decir, es aquel punto de actividad en el cual no existe utilidad, ni pérdida.
