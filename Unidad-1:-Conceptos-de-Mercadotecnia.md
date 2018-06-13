@@ -22,6 +22,8 @@
 
 **Mercadotecnia Industrial:** Se encarga de crear estrategias de ventas activas para los productos dirigidos a profesionales de varias áreas.
 
+**Producto:** Todo aquello que puede ofrecerse para satisfacer una necesidad o un deseo y es tangible.
+
 ** Proveedores ** : Proporcionan los recursos que la empresa 
 necesita para producir sus bienes y servicios.
 
