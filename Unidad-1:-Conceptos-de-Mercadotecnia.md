@@ -2,9 +2,15 @@
 
 **Administración de la Mercadotecnia** Es el proceso de planeación, organización, dirección y control de los esfuerzos destinados a conseguir los intercambios deseados con los mercados que se tienen como objetivos por parte de la organización.
 
+**Autosuficiencia económica** : Es un término comúnmente usado en la economía que indica la condición de las personas, lugares, mecanismos, sociedades, sistemas industriales o naciones que luchan por su autoabastecimiento o que rechazan toda ayuda externa.
+
+**Capitalismo** : Sistema económico y social basado en la propiedad privada de los medios de producción, en la importancia del capital como generador de riqueza y en la asignación de los recursos a través del mecanismo del mercado.
+
 ****Clientes**** : Es el comprador potencial o real de los productos o servicios , puede ser una persona o una empresa
 
 **Competidores** Es el conjunto de compañías que coinciden en el mismo mercado u ofrecen productos parecidos. Lo cual causa mayor oferta y origina una repartición del mercado.
+
+ **Consumismo** : Es una tendencia humana a adquirir bienes y servicios en mayor cantidad de lo necesario, estimulada por la publicidad, el progreso tecnológico y la competitividad.
 
 **Intermediarios financieros** Incluyen bancos, empresas de crédito, aseguradoras y otros negocios que ayudan a financiar las transacciones o asegurarse contra los riesgos asociados 
 
