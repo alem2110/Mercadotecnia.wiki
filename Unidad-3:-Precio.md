@@ -26,3 +26,18 @@ producción.
 **Precio de Economía: precio bajo, con costos de mercadotecnia y promoción del producto al mínimo.
 
 **Valor Agregado** Es un concepto utilizado en economía, finanzas y contabilidad con dos significados diferentes. Desde el punto de vista contable, la gran diferencia entre el importe de las ventas y el de las compras, es decir, la diferencia entre los precios de mercado y costos de producción.
+
+**Estrategias de Precio** Se denomina estrategia de precios a todos aquellos recursos de marketing que una empresa puede desarrollar consistentes en la modificación de los precios de sus productos.
+
+**Precio de penetración** El precio cobrado por los productos y servicios se establece artificialmente bajo para ganar participación de mercados.
+
+**Precio de Descreme** Cobrar un precio más alto porque el producto tiene una ventaja competitiva sustancial.
+
+**Precios Psicológicos** Empleados cuando queremos que el consumidor responda de forma emocional en vez de racional.
+
+**Precio por Línea de Producto** Establece los precios para una línea completa de productos. El objetivo es maximizar las 
+ganancias.
+
+**Precio de Producto Opcional** Los elementos “extra” incrementan el precio total del producto o servicio.
+
+**Precio de Producto Cautivo** Cuando los productos tienen complementos, las compañías cargarán un precio premium, ya que el consumidor no tiene opción.
