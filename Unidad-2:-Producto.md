@@ -43,4 +43,4 @@ Etapas del Ciclo de Vida del Producto:
 
 **Madurez** las ventas están casi en su punto más alto, pero el índice de crecimiento está disminuyendo; nuevos competidores en el mercado o saturación.
 
-**Declive (Declinación) ** última etapa del ciclo, cuando las ventas empiezan a caer.
+**Declive (Declinación)** última etapa del ciclo, cuando las ventas empiezan a caer.
