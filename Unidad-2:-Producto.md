@@ -33,3 +33,11 @@ No se puede:
 Características únicas, no hay comparación
 Se hace investigación extensiva
 El consumidor está dispuesto a pagar un precio premium.
+
+**Ciclo de Vida del Producto** Describe las etapas a través de las cuales un producto transita desde que fue concebido hasta que es retirado del mercado. 
+Etapas del Ciclo de Vida del Producto:
+
+**Introducción** Se realiza investigación, desarrollo y posterior lanzamiento del producto.
+**Crecimiento** Cuando las ventas están incrementando a su velocidad más alta.
+**Madurez** las ventas están casi en su punto más alto, pero el índice de crecimiento está disminuyendo; nuevos competidores en el mercado o saturación.
+**Declive (Declinación) ** última etapa del ciclo, cuando las ventas empiezan a caer.
