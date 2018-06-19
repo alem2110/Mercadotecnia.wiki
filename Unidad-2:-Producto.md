@@ -13,6 +13,10 @@
 **Intermediarios de Marketing:** Empresas que ayudan a la compañía a promover, vender y distribuir sus productos a
 los compradores finales.
 
+Medio ambientes de la Mercadotecnia:
+-Micro Ambiente 
+-Macro Ambiente
+
 **Proceso de difusión:** El proceso por el que una innovación se propaga dentro de un sistema social a lo largo del tiempo. 
 
 **Proveedores:** Son los que proporcionan los recursos que la empresa necesita para producir sus bienes y/o servicios
