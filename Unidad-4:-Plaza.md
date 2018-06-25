@@ -5,7 +5,7 @@
 **Características de los bienes durables:**
 -Son Tangibles, sobreviven más, requieren de venta personal y requieren garantía.
 
-*Conflicto** : Define al conjunto de dos o más hipotéticas situaciones que son excluyentes, esto quiere decir que no pueden darse en forma simultánea. 
+**Conflicto** : Define al conjunto de dos o más hipotéticas situaciones que son excluyentes, esto quiere decir que no pueden darse en forma simultánea. 
 
 **Conflicto vertical** : es el que ocurre entre organizaciones que trabajan juntas para proveer el mismo producto al consumidor.
 
