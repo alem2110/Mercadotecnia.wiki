@@ -13,6 +13,8 @@
 
 **Distribucion**es la accion y efecto de distribuir, el termino, que procede del latín distributío, es muy habitual en el comercio para nombrar al reparto de productos
 
+**Estrategia Push** es aquella dirigida hacia los canales de distribución, es decir, se trata de una estrategia de marketing que funciona siguiendo un sentido descendiente desde el fabricante al canal de distribución y del canal al consumidor.
+
 **Funciones de los canales de distribución:** 
 * Información: Recabar y distribuir información e investigaciones de mercado.
 * Promoción: Desarrollar y difundir comunicaciones persuasivas.
