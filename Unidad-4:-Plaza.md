@@ -2,7 +2,7 @@
 
 ****Canal de Distribucion**** : Conjunto de organizaciones independientes que ayudan a que un producto o servicio este disponible para uso o consumo por parte del consumidor o usuario industrial.
 
-**Características de los bienes durables:
+**Características de los bienes durables:**
 -Son Tangibles, sobreviven más, requieren de venta personal y requieren garantía.
 
 *Conflicto** : Define al conjunto de dos o más hipotéticas situaciones que son excluyentes, esto quiere decir que no pueden darse en forma simultánea. 
