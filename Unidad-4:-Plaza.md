@@ -7,7 +7,7 @@
 
 **Conflicto vertical** : es el que ocurre entre organizaciones que trabajan juntas para proveer el mismo producto al consumidor.
 
-*Desintermediación**: Sustitución de los distribuidores tradicionales de un canal de distribución por otro tipo de intermediarios totalmente nuevos.
+**Desintermediación**: Sustitución de los distribuidores tradicionales de un canal de distribución por otro tipo de intermediarios totalmente nuevos.
 
 **Distribucion**es la accion y efecto de distribuir, el termino, que procede del latín distributío, es muy habitual en el comercio para nombrar al reparto de productos
 
