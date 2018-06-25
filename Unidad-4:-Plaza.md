@@ -1,5 +1,7 @@
 # Unidad 4: Plaza
 
+****Canal de Distribucion**** : Conjunto de organizaciones independientes que ayudan a que un producto o servicio este disponible para uso o consumo por parte del consumidor o usuario industrial.
+
 **Características de los bienes durables:
 -Son Tangibles, sobreviven más, requieren de venta personal y requieren garantía.
 
