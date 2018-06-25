@@ -11,4 +11,6 @@
 
 **Distribucion**es la accion y efecto de distribuir, el termino, que procede del latín distributío, es muy habitual en el comercio para nombrar al reparto de productos
 
+**Licencia** Es un acuerdo contractual para utilizar un nombre de marca, patente o propiedad que pertenece a otra entidad comercial. Por ejemplo una compañía de juguetes puede usar a los personajes de alguna caricatura para sus productos.
+
 **Mayorista** Persona o compañía que compra grandes cantidades de bienes de distintos productores para revenderlos a los detallistas.
