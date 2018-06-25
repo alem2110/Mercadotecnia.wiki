@@ -13,6 +13,7 @@
 
 **Distribucion**es la accion y efecto de distribuir, el termino, que procede del latín distributío, es muy habitual en el comercio para nombrar al reparto de productos
 
+
 **Estrategia Push** es aquella dirigida hacia los canales de distribución, es decir, se trata de una estrategia de marketing que funciona siguiendo un sentido descendiente desde el fabricante al canal de distribución y del canal al consumidor.
 
 **Funciones de los canales de distribución:** 
@@ -24,3 +25,13 @@
 **Licencia** Es un acuerdo contractual para utilizar un nombre de marca, patente o propiedad que pertenece a otra entidad comercial. Por ejemplo una compañía de juguetes puede usar a los personajes de alguna caricatura para sus productos.
 
 **Mayorista** Persona o compañía que compra grandes cantidades de bienes de distintos productores para revenderlos a los detallistas.
+
+**Agentes:** Persona o compañía que actúa como agente intermediario, quien tiene la autoridad de vender el producto a los mayoristas, detallistas y/o consumidores.
+
+**Detallistas:** Un detallista compra bienes o productos en grandes cantidades a los productores o a través de un mayorista, y luego vende menores cantidades al consumidor. 
+
+**Servicio de Mostrador:** Se refiere al proceso de procurar la mercancía desde el mostrador.
+
+**Servicio de Entrega:** Es un servicio para los individuos que tiene un estilo de vida extremadamente ocupada y no tienen suficiente tiempo para acudir a la tienda.
+
+**Autoservicio:** Los individuos tienen la libertad de tomar la mercancía por sí mismos.
