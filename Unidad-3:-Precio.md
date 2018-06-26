@@ -46,3 +46,5 @@ ganancias.
 **Precio de Producto Opcional** Los elementos “extra” incrementan el precio total del producto o servicio.
 
 **Precio de Producto Cautivo** Cuando los productos tienen complementos, las compañías cargarán un precio premium, ya que el consumidor no tiene opción.
+
+**Servicio** es una acción, hecho o esfuerzo valuable realizado para satisfacer una necesidad o demanda.
