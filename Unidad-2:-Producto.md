@@ -48,3 +48,5 @@ Etapas del Ciclo de Vida del Producto:
 **Madurez** las ventas están casi en su punto más alto, pero el índice de crecimiento está disminuyendo; nuevos competidores en el mercado o saturación.
 
 **Declive (Declinación)** última etapa del ciclo, cuando las ventas empiezan a caer.
+
+**Costo** es una valuación monetaria de esfuerzo, material, recursos, tiempo y utilidades consumidas, riesgos corridos, oportunidad perdida de producción de un bien o servicio.
