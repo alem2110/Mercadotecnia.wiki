@@ -50,3 +50,4 @@ necesita para producir sus bienes y servicios.
 
 **Proveedores** Persona o empresa que abastece de algunos artículos o recursos  necesarios para una empresa produzca sus bienes o servicios.
 
+**Producto** es un bien, servicio o idea, que consiste en un paquete de atributos tangibles o intangibles que tienen el potencial de satisfacer al cliente, a cambio de dinero u otra unidad de valor.
