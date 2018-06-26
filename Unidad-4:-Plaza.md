@@ -35,3 +35,5 @@
 **Servicio de Entrega:** Es un servicio para los individuos que tiene un estilo de vida extremadamente ocupada y no tienen suficiente tiempo para acudir a la tienda.
 
 **Autoservicio:** Los individuos tienen la libertad de tomar la mercancía por sí mismos.
+
+**Estrategia** es el arte y ciencia, de planificar y juntar recursos para su uso más efectivo en un futuro deseado para llegar a una meta o dar solución a un problema.
