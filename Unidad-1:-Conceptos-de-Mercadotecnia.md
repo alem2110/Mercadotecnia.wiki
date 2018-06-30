@@ -24,7 +24,7 @@
 
 **Mercadotecnia Comercial:** Se encarga de crear estrategias de mercadotecnia orientadas al último consumidor, buscando satisfacer sus necesidades.
 
-**Mercadotecnia Emocional: ** Se busca llegar al cliente pero no con el objetivo de vender un producto o un servicio explicando las caracterices que posee. Se busca llegar a través de emociones y se consigue incitar indirectamente a algunos tipos de acciones en el cliente.
+**Mercadotecnia Emocional:** Se busca llegar al cliente pero no con el objetivo de vender un producto o un servicio explicando las caracterices que posee. Se busca llegar a través de emociones y se consigue incitar indirectamente a algunos tipos de acciones en el cliente.
 
 **Mercadotecnia Industrial:** Se encarga de crear estrategias de ventas activas para los productos dirigidos a profesionales de varias áreas.
 
