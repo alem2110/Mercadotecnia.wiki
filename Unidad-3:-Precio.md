@@ -27,6 +27,8 @@ producción.
 
 **Precio Premium**Premium es un adjetivo que se utiliza para calificar a un servicio o un producto de caracteristicas especiales, de calidad superior a la media, Lo habitual es que lo premium sea un privilegio destinado a aquellos consumidores que pagan un monto adicional.
 
+**Precio Promocionales** Se utiliza esta estrategia con un grupo específico de clientes, de forma que se les diferencia del resto de clientes por sus beneficios en precios y demás beneficios. (Son los precios bajos para promocionar un producto)
+
 **Precios Psicológicos** Empleados cuando queremos que el consumidor responda de forma emocional en vez de racional.
 
 **Precio por Línea de Producto** Establece los precios para una línea completa de productos. El objetivo es maximizar las 
