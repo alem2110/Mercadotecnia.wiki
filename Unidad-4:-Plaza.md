@@ -39,3 +39,5 @@
 **Servicio de Entrega:** Es un servicio para los individuos que tiene un estilo de vida extremadamente ocupada y no tienen suficiente tiempo para acudir a la tienda.
 
 **Estrategia** es el arte y ciencia, de planificar y juntar recursos para su uso más efectivo en un futuro deseado para llegar a una meta o dar solución a un problema.
+
+**Plaza** Hace referencia a las plazas o puntos de venta en donde el producto es ofrecido o vendido a los consumidores, así como a la forma en que es distribuido o trasladado hacia dichas plazas o puntos de venta.
