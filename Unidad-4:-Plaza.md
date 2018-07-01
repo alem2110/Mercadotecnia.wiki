@@ -1,5 +1,9 @@
 # Unidad 4: Plaza
 
+**Agentes:** Persona o compañía que actúa como agente intermediario, quien tiene la autoridad de vender el producto a los mayoristas, detallistas y/o consumidores.
+
+**Autoservicio:** Los individuos tienen la libertad de tomar la mercancía por sí mismos.
+
 ****Canal de Distribucion**** : Conjunto de organizaciones independientes que ayudan a que un producto o servicio este disponible para uso o consumo por parte del consumidor o usuario industrial.
 
 **Características de los bienes durables:**
@@ -8,6 +12,8 @@
 **Conflicto** : Define al conjunto de dos o más hipotéticas situaciones que son excluyentes, esto quiere decir que no pueden darse en forma simultánea. 
 
 **Conflicto vertical** : es el que ocurre entre organizaciones que trabajan juntas para proveer el mismo producto al consumidor.
+
+**Detallistas:** Un detallista compra bienes o productos en grandes cantidades a los productores o a través de un mayorista, y luego vende menores cantidades al consumidor. 
 
 **Desintermediación**: Sustitución de los distribuidores tradicionales de un canal de distribución por otro tipo de intermediarios totalmente nuevos.
 
@@ -26,14 +32,8 @@
 
 **Mayorista** Persona o compañía que compra grandes cantidades de bienes de distintos productores para revenderlos a los detallistas.
 
-**Agentes:** Persona o compañía que actúa como agente intermediario, quien tiene la autoridad de vender el producto a los mayoristas, detallistas y/o consumidores.
-
-**Detallistas:** Un detallista compra bienes o productos en grandes cantidades a los productores o a través de un mayorista, y luego vende menores cantidades al consumidor. 
-
 **Servicio de Mostrador:** Se refiere al proceso de procurar la mercancía desde el mostrador.
 
 **Servicio de Entrega:** Es un servicio para los individuos que tiene un estilo de vida extremadamente ocupada y no tienen suficiente tiempo para acudir a la tienda.
-
-**Autoservicio:** Los individuos tienen la libertad de tomar la mercancía por sí mismos.
 
 **Estrategia** es el arte y ciencia, de planificar y juntar recursos para su uso más efectivo en un futuro deseado para llegar a una meta o dar solución a un problema.
