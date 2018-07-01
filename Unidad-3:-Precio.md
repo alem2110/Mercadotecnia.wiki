@@ -15,6 +15,7 @@ producción.
 -Son intangibles,
 (No sé pueden tocar, ver, degustar,escuchar,sentir.)
 
+**Estrategias de Precio** Se denomina estrategia de precios a todos aquellos recursos de marketing que una empresa puede desarrollar consistentes en la modificación de los precios de sus productos.
 
 **Precio** Generalmente se denomina precio al pago o recompensa asignado a la obtencion de bienes o servicios o una mercancia cualquiera. A pesar que tal pago no necesariamente se efectua en dinero los precios son generalmente referidos o medidos en unidades monetarias.
 
@@ -41,7 +42,5 @@ ganancias.
 **Precio de Economía: precio bajo, con costos de mercadotecnia y promoción del producto al mínimo.
 
 **Valor Agregado** Es un concepto utilizado en economía, finanzas y contabilidad con dos significados diferentes. Desde el punto de vista contable, la gran diferencia entre el importe de las ventas y el de las compras, es decir, la diferencia entre los precios de mercado y costos de producción.
-
-**Estrategias de Precio** Se denomina estrategia de precios a todos aquellos recursos de marketing que una empresa puede desarrollar consistentes en la modificación de los precios de sus productos.
 
 **Servicio** es una acción, hecho o esfuerzo valuable realizado para satisfacer una necesidad o demanda.
