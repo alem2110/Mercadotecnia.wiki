@@ -8,6 +8,18 @@
 
 **Bienes industriales** Productos adquiridos por individuos y organizaciones para procesarlos o utilizarlos en algún negocio
 
+**Ciclo de Vida del Producto** Describe las etapas a través de las cuales un producto transita desde que fue concebido hasta que es retirado del mercado. 
+
+Etapas del Ciclo de Vida del Producto:
+
+**Crecimiento** Es la segunda etapa, durante esta etapa las ventas están incrementando a su velocidad más alta.
+
+**Declive (Declinación)** Es la última etapa del ciclo, cuando las ventas empiezan a caer.
+
+**Introducción** Es la primera etapa, en ella se realiza investigación, desarrollo y posterior lanzamiento del producto.
+
+**Madurez** La tercera etapa del ciclo, las ventas están casi en su punto más alto, pero el índice de crecimiento está disminuyendo; nuevos competidores en el mercado o saturación.
+
 **Comercialización:** Conjunto de acciones y procedimientos para introducir eficazmente los productos en el sistema de distribución. Comercializar un producto consiste en encontrar para él la presentación y el acondicionamiento que lo vuelvan atractivo en el mercado.
 
 **Intermediarios de Marketing:** Empresas que ayudan a la compañía a promover, vender y distribuir sus productos a
