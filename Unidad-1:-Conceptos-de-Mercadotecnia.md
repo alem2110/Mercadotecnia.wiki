@@ -12,6 +12,16 @@
 
  **Consumismo** : Es una tendencia humana a adquirir bienes y servicios en mayor cantidad de lo necesario, estimulada por la publicidad, el progreso tecnológico y la competitividad.
 
+**Enfoque de Producción** Los clientes prefieren los productos que están disponibles y que son costeables. Orientado en la eficiencia de la producción y la distribución.
+
+**Enfoque de Producto** Los consumidores prefieren los productos que ofrezcan la mejor calidad, desempeño y características innovadoras.
+
+**Enfoque de Ventas** Los consumidores comprarán suficientes productos sólo a través de esfuerzos de venta y promoción.
+
+**Enfoque de Marketing** Los consumidores comprarán los productos que satisfagan sus necesidades (incluso cuando aún no as conozcan).
+
+**Enfoque de Marketing Social** La compañía debe considerar los deseos de los clientes, los requerimientos de la compañía y los intereses a largo plazo de la sociedad.
+
 **Intermediarios financieros** Incluyen bancos, empresas de crédito, aseguradoras y otros negocios que ayudan a financiar las transacciones o asegurarse contra los riesgos asociados 
 
 **Intermediarios del marketing** ayudan a la empresa a promover, vender y distribuir sus productos a los compradores finales. Incluyen a los revendedores, empresas de distribución física, agencias de servicios de marketing e intermediarios financieros
@@ -34,17 +44,6 @@
 necesita para producir sus bienes y servicios.
 
 **Publicos:** Cualquier grupo que tiene un interés real o potencial en, o un impacto sobre, la capacidad de una organización para alcanzar sus objetivos.
-
-
-**Enfoque de Producción** Los clientes prefieren los productos que están disponibles y que son costeables. Orientado en la eficiencia de la producción y la distribución.
-
-**Enfoque de Producto** Los consumidores prefieren los productos que ofrezcan la mejor calidad, desempeño y características innovadoras.
-
-**Enfoque de Ventas** Los consumidores comprarán suficientes productos sólo a través de esfuerzos de venta y promoción.
-
-**Enfoque de Marketing** Los consumidores comprarán los productos que satisfagan sus necesidades (incluso cuando aún no as conozcan).
-
-**Enfoque de Marketing Social** La compañía debe considerar los deseos de los clientes, los requerimientos de la compañía y los intereses a largo plazo de la sociedad.
 
 **Mercadotecnia  Emocional** Se  busca  llegar  a  través  de emociones  de sorpresa,  felicidad,  miedo, pena, amor,…  y se consigue  incitar  indirectamente  a algunos  tipos de  acciones  en  el cliente. 
 
