@@ -26,14 +26,6 @@ producción.
 
 **Precio Premium**Premium es un adjetivo que se utiliza para calificar a un servicio o un producto de caracteristicas especiales, de calidad superior a la media, Lo habitual es que lo premium sea un privilegio destinado a aquellos consumidores que pagan un monto adicional.
 
-**Punto de equilibrio:** Es aquel punto de actividad en el cual los ingresos totales son exactamente equivalentes a los costos totales asociados con la venta o creación de un producto. Es decir, es aquel punto de actividad en el cual no existe utilidad, ni pérdida.
-
-**Precio de Economía: precio bajo, con costos de mercadotecnia y promoción del producto al mínimo.
-
-**Valor Agregado** Es un concepto utilizado en economía, finanzas y contabilidad con dos significados diferentes. Desde el punto de vista contable, la gran diferencia entre el importe de las ventas y el de las compras, es decir, la diferencia entre los precios de mercado y costos de producción.
-
-**Estrategias de Precio** Se denomina estrategia de precios a todos aquellos recursos de marketing que una empresa puede desarrollar consistentes en la modificación de los precios de sus productos.
-
 **Precios Psicológicos** Empleados cuando queremos que el consumidor responda de forma emocional en vez de racional.
 
 **Precio por Línea de Producto** Establece los precios para una línea completa de productos. El objetivo es maximizar las 
@@ -42,5 +34,14 @@ ganancias.
 **Precio de Producto Opcional** Los elementos “extra” incrementan el precio total del producto o servicio.
 
 **Precio de Producto Cautivo** Cuando los productos tienen complementos, las compañías cargarán un precio premium, ya que el consumidor no tiene opción.
+
+
+**Punto de equilibrio:** Es aquel punto de actividad en el cual los ingresos totales son exactamente equivalentes a los costos totales asociados con la venta o creación de un producto. Es decir, es aquel punto de actividad en el cual no existe utilidad, ni pérdida.
+
+**Precio de Economía: precio bajo, con costos de mercadotecnia y promoción del producto al mínimo.
+
+**Valor Agregado** Es un concepto utilizado en economía, finanzas y contabilidad con dos significados diferentes. Desde el punto de vista contable, la gran diferencia entre el importe de las ventas y el de las compras, es decir, la diferencia entre los precios de mercado y costos de producción.
+
+**Estrategias de Precio** Se denomina estrategia de precios a todos aquellos recursos de marketing que una empresa puede desarrollar consistentes en la modificación de los precios de sus productos.
 
 **Servicio** es una acción, hecho o esfuerzo valuable realizado para satisfacer una necesidad o demanda.
