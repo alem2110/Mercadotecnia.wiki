@@ -30,6 +30,8 @@
 
 **Licencia** Es un acuerdo contractual para utilizar un nombre de marca, patente o propiedad que pertenece a otra entidad comercial. Por ejemplo una compañía de juguetes puede usar a los personajes de alguna caricatura para sus productos.
 
+**Logística:** es el proceso de planificar, implementar y controlar el eficiente y eficaz flujo y almacenamiento de productos, servicios y la información involucrada desde el punto de origen al punto de  consumo con el proposito de ajustarse a los requerimientos del cliente o consumidor.
+
 **Mayorista** Persona o compañía que compra grandes cantidades de bienes de distintos productores para revenderlos a los detallistas.
 
 **Servicio de Mostrador:** Se refiere al proceso de procurar la mercancía desde el mostrador.
