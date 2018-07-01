@@ -12,6 +12,8 @@
 
  **Consumismo** : Es una tendencia humana a adquirir bienes y servicios en mayor cantidad de lo necesario, estimulada por la publicidad, el progreso tecnológico y la competitividad.
 
+**Demanda Rebosante:**  Es cuando la demanda es superior a la capacidad de producción de la empresa.
+
 **Enfoque de Producción** Los clientes prefieren los productos que están disponibles y que son costeables. Orientado en la eficiencia de la producción y la distribución.
 
 **Enfoque de Producto** Los consumidores prefieren los productos que ofrezcan la mejor calidad, desempeño y características innovadoras.
