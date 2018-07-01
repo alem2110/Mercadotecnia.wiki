@@ -8,6 +8,8 @@
 
 **Bienes industriales** Productos adquiridos por individuos y organizaciones para procesarlos o utilizarlos en algún negocio
 
+**Bienes no Durables** son aquellos bienes que son tangibles y se consumen en uno o dos usos.
+
 **Ciclo de Vida del Producto** Describe las etapas a través de las cuales un producto transita desde que fue concebido hasta que es retirado del mercado. 
 
 **Crecimiento** Es la segunda etapa del ciclo de vida de un producto. Durante esta etapa las ventas están incrementando a su velocidad más alta.
