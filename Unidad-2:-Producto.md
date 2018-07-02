@@ -18,8 +18,6 @@
 
 **Declive (Declinación)** Es la última etapa del ciclo de un producto, cuando las ventas empiezan a caer.
 
-**Demanda** : es la cantidad de bienes y/o servicios que los compradores o consumidores están dispuestos a adquirir para satisfacer sus necesidades o deseos, quienes además, tienen la capacidad de pago para realizar la transacción a un precio determinado y en un lugar establecido.
-
 **Intermediarios de Marketing:** Empresas que ayudan a la compañía a promover, vender y distribuir sus productos a
 los compradores finales.
 
@@ -40,6 +38,8 @@ Medio ambientes de la Mercadotecnia:
 **Producto Aumentado** Al construir un producto aumentado alrededor de los beneficios básicos y de producto real, se ofrece al consumidor servicios y beneficios adicionales. Es aquel que supera las expectativas que los consumidores habían depositado en el, es el tercer escalafón dentro de los niveles para clasificar al producto
 
 **Proceso de Adopción:**  Conjunto de decisiones sucesivas que un cliente toma antes de aceptar la innovación
+
+**Prototipo** : es un objeto que sirve como referencia para futuros modelos en una misma cadena de producción.
 
 **Prueba de mercado**es una técnica de investigación que consiste en procurar conocer directamente la respuesta de las personas ante un producto, servicio, idea, publicidad, etc., con el fin de obtener determinada información necesaria para una investigacíon
 
