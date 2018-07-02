@@ -13,6 +13,8 @@
 
 **Conflicto vertical** : es el que ocurre entre organizaciones que trabajan juntas para proveer el mismo producto al consumidor.
 
+**Contacto** : Encontrar a los posibles compradores y comunicarse con ellos
+
 **Detallistas:** Un detallista compra bienes o productos en grandes cantidades a los productores o a través de un mayorista, y luego vende menores cantidades al consumidor. 
 
 **Desintermediación**: Sustitución de los distribuidores tradicionales de un canal de distribución por otro tipo de intermediarios totalmente nuevos.
