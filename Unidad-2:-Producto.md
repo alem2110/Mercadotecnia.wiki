@@ -18,6 +18,8 @@
 
 **Declive (Declinación)** Es la última etapa del ciclo de un producto, cuando las ventas empiezan a caer.
 
+**Demanda** : es la cantidad de bienes y/o servicios que los compradores o consumidores están dispuestos a adquirir para satisfacer sus necesidades o deseos, quienes además, tienen la capacidad de pago para realizar la transacción a un precio determinado y en un lugar establecido.
+
 **Intermediarios de Marketing:** Empresas que ayudan a la compañía a promover, vender y distribuir sus productos a
 los compradores finales.
 
