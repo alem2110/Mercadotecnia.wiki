@@ -12,7 +12,7 @@ producción.
 **Crecimiento:** Es cuando las ventas estan en incrementando su volumen a su mas alta velocidad.
 
 **Características de un servicio:
--Son intangibles,
+-Son intangibles,base 
 (No sé pueden tocar, ver, degustar,escuchar,sentir.)
 
 **Estrategias de Precio** Se denomina estrategia de precios a todos aquellos recursos de marketing que una empresa puede desarrollar consistentes en la modificación de los precios de sus productos.
@@ -44,5 +44,8 @@ ganancias.
 **Precio de Economía: precio bajo, con costos de mercadotecnia y promoción del producto al mínimo.
 
 **Valor Agregado** Es un concepto utilizado en economía, finanzas y contabilidad con dos significados diferentes. Desde el punto de vista contable, la gran diferencia entre el importe de las ventas y el de las compras, es decir, la diferencia entre los precios de mercado y costos de producción.
+
+** Valor optimo ** Ofrecer la combinación perfecta de calidad y
+buen servicio a un precio aceptable
 
 **Servicio** es una acción, hecho o esfuerzo valuable realizado para satisfacer una necesidad o demanda.
