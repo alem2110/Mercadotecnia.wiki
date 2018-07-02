@@ -38,6 +38,7 @@ ganancias.
 
 **Precio de Producto Cautivo** Cuando los productos tienen complementos, las compañías cargarán un precio premium, ya que el consumidor no tiene opción.
 
+*Promoción** : es la acción de promocionar una persona, cosa, servicio, etc. Tiene como objetivo promover y divulgar productos, servicios, bienes o ideas, para dar a conocer y persuadir al público de realizar un acto de consumo.
 
 **Punto de equilibrio:** Es aquel punto de actividad en el cual los ingresos totales son exactamente equivalentes a los costos totales asociados con la venta o creación de un producto. Es decir, es aquel punto de actividad en el cual no existe utilidad, ni pérdida.
 
