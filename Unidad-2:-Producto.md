@@ -23,6 +23,8 @@ los compradores finales.
 
 **Introducción** Es la primera etapa del ciclo de un producto, en ella se realiza investigación, desarrollo y posterior lanzamiento del producto.
 
+**Intangible** No puede tener una presencia real fisica como la tiene el producto.
+
 **Madurez** La tercera etapa del ciclo de un producto, las ventas están casi en su punto más alto, pero el índice de crecimiento está disminuyendo; nuevos competidores en el mercado o saturación.
 
 Medio ambientes de la Mercadotecnia:
