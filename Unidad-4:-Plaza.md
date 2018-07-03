@@ -11,6 +11,8 @@
 
 **Conflicto** : Define al conjunto de dos o más hipotéticas situaciones que son excluyentes, esto quiere decir que no pueden darse en forma simultánea. 
 
+**Conflicto de horizontal**: es el que ocurre entre miembros del canal que esten en el mismo nivel
+
 **Conflicto vertical** : es el que ocurre entre organizaciones que trabajan juntas para proveer el mismo producto al consumidor.
 
 **Contacto** : Encontrar a los posibles compradores y comunicarse con ellos
