@@ -49,4 +49,6 @@ ganancias.
 ** Valor optimo ** Ofrecer la combinación perfecta de calidad y
 buen servicio a un precio aceptable
 
+**Valor percibido**: es el valor que le dá un cliente al producto juzgando por la percepción que tiene sobre las cualidades del mismo producto 
+
 **Servicio** es una acción, hecho o esfuerzo valuable realizado para satisfacer una necesidad o demanda.
