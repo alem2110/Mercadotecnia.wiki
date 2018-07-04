@@ -51,4 +51,4 @@ necesita para producir sus bienes y servicios.
 
 **Proveedores** Persona o empresa que abastece de algunos artículos o recursos  necesarios para una empresa produzca sus bienes o servicios.
 
-**Trueque** Acción de dar una cosa y recibir otra a cambio, especialmente cuando se trata de un intercambio de productos sin que intervenga el dinero.
+**Trueque** Es el proceso de intercambio de un bien, por otro. El intercambio en la mayoría de las ocasiones se realiza por un objeto del mismo valor percibido.
