@@ -51,6 +51,8 @@ No se puede:
 * Escuchar
 * Sentir
 
+**Servicio** es una acción, hecho o esfuerzo valuable realizado para satisfacer una necesidad o demanda.
+
 **Bienes de Especialidad:**
 Características únicas, no hay comparación
 Se hace investigación extensiva
