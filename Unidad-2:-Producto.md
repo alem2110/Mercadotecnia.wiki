@@ -37,8 +37,6 @@ Medio ambientes de la Mercadotecnia:
 
 **Producto Aumentado** Al construir un producto aumentado alrededor de los beneficios básicos y de producto real, se ofrece al consumidor servicios y beneficios adicionales. Es aquel que supera las expectativas que los consumidores habían depositado en el, es el tercer escalafón dentro de los niveles para clasificar al producto
 
-**Producto** es un bien, servicio o idea, que consiste en un paquete de atributos tangibles o intangibles que tienen el potencial de satisfacer al cliente, a cambio de dinero u otra unidad de valor.
-
 **Proceso de Adopción:**  Conjunto de decisiones sucesivas que un cliente toma antes de aceptar la innovación
 
 **Prototipo** : es un objeto que sirve como referencia para futuros modelos en una misma cadena de producción.
@@ -69,4 +67,3 @@ Etapas del Ciclo de Vida del Producto:
 
 **Declive (Declinación)** última etapa del ciclo, cuando las ventas empiezan a caer.
 
-**Costo** es una valuación monetaria de esfuerzo, material, recursos, tiempo y utilidades consumidas, riesgos corridos, oportunidad perdida de producción de un bien o servicio.
