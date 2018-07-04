@@ -40,6 +40,8 @@
 
 **Mayorista** Persona o compañía que compra grandes cantidades de bienes de distintos productores para revenderlos a los detallistas.
 
+**Necesidades fisiológicas.** En el mundo comercial estamos pensando en satisfacer las necesidades básicas del cliente cuando diseñamos productos con poco valor añadido, casi commodities. 
+
 **Servicio de Mostrador:** Se refiere al proceso de procurar la mercancía desde el mostrador.
 
 **Servicio de Entrega:** Es un servicio para los individuos que tiene un estilo de vida extremadamente ocupada y no tienen suficiente tiempo para acudir a la tienda.
