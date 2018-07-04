@@ -17,6 +17,10 @@
 
 **Contacto** : Encontrar a los posibles compradores y comunicarse con ellos
 
+**Corredores** Reunen a compradores y vendedores y les ayudan en
+las negociaciones. No llevan inventarios, no asumen riesgos, ni
+participan en el financiamiento.
+
 **Detallistas:** Un detallista compra bienes o productos en grandes cantidades a los productores o a través de un mayorista, y luego vende menores cantidades al consumidor. 
 
 **Desintermediación**: Sustitución de los distribuidores tradicionales de un canal de distribución por otro tipo de intermediarios totalmente nuevos.
