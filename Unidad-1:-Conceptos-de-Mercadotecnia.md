@@ -50,3 +50,5 @@ necesita para producir sus bienes y servicios.
 **Mercadotecnia  Emocional** Se  busca  llegar  a  través  de emociones  de sorpresa,  felicidad,  miedo, pena, amor,…  y se consigue  incitar  indirectamente  a algunos  tipos de  acciones  en  el cliente. 
 
 **Proveedores** Persona o empresa que abastece de algunos artículos o recursos  necesarios para una empresa produzca sus bienes o servicios.
+
+**Trueque** Acción de dar una cosa y recibir otra a cambio, especialmente cuando se trata de un intercambio de productos sin que intervenga el dinero.
