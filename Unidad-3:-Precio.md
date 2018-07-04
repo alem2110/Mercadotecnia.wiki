@@ -48,6 +48,9 @@ ganancias.
 
 **Precio de Economía: precio bajo, con costos de mercadotecnia y promoción del producto al mínimo.
 
+**Precio de Paquete** Los vendedores combinan algunos productos en
+el mismo paquete. Usado para inventario excedente, producto en las últimas etapas del ciclo de vida, desplazar productos menos interesantes y productos de lento desplazamiento.
+
 **Reducción de Precio ** El descuento directo en el precio de un producto es el tipo de promoción que menos deteriora la imagen de marca, es mas atractivo para los consumidores
 
 **Valor Agregado** Es un concepto utilizado en economía, finanzas y contabilidad con dos significados diferentes. Desde el punto de vista contable, la gran diferencia entre el importe de las ventas y el de las compras, es decir, la diferencia entre los precios de mercado y costos de producción.
