@@ -26,6 +26,8 @@
 
 **Estrategia Push** es aquella dirigida hacia los canales de distribución, es decir, se trata de una estrategia de marketing que funciona siguiendo un sentido descendiente desde el fabricante al canal de distribución y del canal al consumidor.
 
+**Estrategia de Pull (atracción):** es el tipo de estrategia que consiste en orientar todos los esfuerzos de comunicación hacia el comprador final, tiene como objetivo que el consumidor final exija los productos en los puntos de venta del minorista 
+
 **Franquiciatario:** Es aquel que adquiere el derecho de comercializar un bien o servicio dentro de un mercado exclusivo, utilizando los beneficios que le dan una marca y el apoyo que recibe en la capacitación, manual de operaciones y el manejo del negocio.
 
 **Funciones de los canales de distribución:** 
