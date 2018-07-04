@@ -11,6 +11,8 @@ específico de producción.
 **Costos Variables:** Costos que varían directamente con el nivel de
 producción.
 
+**costo + margen: ** Adición de un margen de contribución estándar a costo de producto
+
 **Crecimiento:** Es cuando las ventas estan en incrementando su volumen a su mas alta velocidad.
 
 **Características de un servicio:
