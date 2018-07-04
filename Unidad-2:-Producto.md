@@ -31,6 +31,9 @@ Medio ambientes de la Mercadotecnia:
 -Micro Ambiente 
 -Macro Ambiente
 
+**P de Producto** Es una oferta hecha a un mercado para satisfacer un deseo o necesidad. Un producto
+puede ser un objeto, servicio, persona, idea, lugar u organización.
+
 **Proceso de difusión:** El proceso por el que una innovación se propaga dentro de un sistema social a lo largo del tiempo. 
 
 **Proveedores:** Son los que proporcionan los recursos que la empresa necesita para producir sus bienes y/o servicios
