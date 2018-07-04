@@ -1,5 +1,7 @@
 # Unidad 3: Precio
 
+**Costo** es una valuación monetaria de esfuerzo, material, recursos, tiempo y utilidades consumidas, riesgos corridos, oportunidad perdida de producción de un bien o servicio.
+
 **Costos Fijos:** Costos que no cambian con los niveles de
 producción o venta.
 
